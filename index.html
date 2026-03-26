@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coletivo Cultural e Social Favela em Ação</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar glass-effect">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Favela <span class="highlight-yellow">em</span> Ação</span>
+            </div>
+            <ul class="nav-links">
+                <li><button class="nav-btn active" data-target="inicio">Início</button></li>
+                <li><button class="nav-btn" data-target="projetos">Projetos</button></li>
+                <li><button class="nav-btn" data-target="campanhas">Campanhas</button></li>
+                <li><button class="nav-btn" data-target="fale-conosco">Contato</button></li>
+                <li id="nav-item-admin" style="display: none;"><button class="nav-btn admin-link" data-target="admin"><i class='bx bx-cog'></i> Painel Admin</button></li>
+            </ul>
+            <div class="mobile-menu-toggle">
+                <i class='bx bx-menu'></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ABA: INÍCIO -->
+        <section id="inicio" class="tab-content active-tab">
+            
+            <!-- Hero Section -->
+            <header class="hero-section" id="hero-section-bg" style="background-image: linear-gradient(to bottom, rgba(15, 76, 129, 0.7), rgba(15, 76, 129, 0.9)), url('assets/hero.png');">
+                <div class="hero-content animate-up">
+                    <span class="badge">Nossa Trajetória</span>
+                    <h1 class="hero-title" id="dyn-hero-title">Transformando Realidades <br/>com Cultura e Ação Social</h1>
+                    <p class="hero-teaser" id="dyn-hero-teaser">O Coletivo Favela em Ação atua transformando vidas na comunidade, promovendo educação, cultura e assistência para quem mais precisa.</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat"><span class="stat-number">+5</span><span class="stat-label">Anos de Histórias</span></div>
+                        <div class="stat"><span class="stat-number">+1000</span><span class="stat-label">Famílias Atendidas</span></div>
+                        <div class="stat"><span class="stat-number">12</span><span class="stat-label">Projetos Ativos</span></div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="https://plataformadedoacaoexemplo.com" target="_blank" class="btn btn-primary pulse-btn">
+                            <i class='bx bx-heart'></i> DOE AQUI
+                        </a>
+                        <a href="https://wa.me/5521999999999?text=Gostaria%20de%20ser%20voluntário!" target="_blank" class="btn btn-secondary">
+                            <i class='bx bx-group'></i> Seja Voluntário
+                        </a>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Missão, Visão e Valores -->
+            <div class="mvv-section grid-container padded-section">
+                <div class="mvv-card card-lilac fade-scroll">
+                    <i class='bx bx-target-lock icon-large'></i>
+                    <h3>Nossa Missão</h3>
+                    <p>Promover a emancipação social através da arte, cultura e educação na favela.</p>
+                </div>
+                <div class="mvv-card card-orange fade-scroll delay-1">
+                    <i class='bx bx-low-vision icon-large'></i>
+                    <h3>Nossa Visão</h3>
+                    <p>Ser um polo de referência em projetos sociais, gerando oportunidades para jovens e adultos.</p>
+                </div>
+                <div class="mvv-card card-green fade-scroll delay-2">
+                    <i class='bx bx-star icon-large'></i>
+                    <h3>Nossos Valores</h3>
+                    <p>Empatia, Solidariedade, Respeito, Transparência e Inclusão.</p>
+                </div>
+            </div>
+
+            <!-- Quadrados Direcionais -->
+            <div class="directions-section padded-section gradient-bg">
+                <h2 class="section-title text-center text-white">Conheça Mais Sobre Nós</h2>
+                <div class="grid-container">
+                    <div class="direction-box">
+                        <div class="box-content">
+                            <h3>HISTÓRIA</h3>
+                            <button class="btn btn-outline-light nav-trigger" data-target="fale-conosco">Saiba Mais</button>
+                        </div>
+                    </div>
+                    <div class="direction-box">
+                        <div class="box-content">
+                            <h3>PROJETOS</h3>
+                            <button class="btn btn-outline-light nav-trigger" data-target="projetos">Saiba Mais</button>
+                        </div>
+                    </div>
+                    <div class="direction-box">
+                        <div class="box-content">
+                            <h3>PREMIAÇÕES E PATROCÍNIOS</h3>
+                            <button class="btn btn-outline-light nav-trigger" data-target="fale-conosco">Saiba Mais</button>
+                        </div>
+                    </div>
+                    <div class="direction-box">
+                        <div class="box-content">
+                            <h3>APOIO</h3>
+                            <button class="btn btn-outline-light nav-trigger" data-target="campanhas">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mural de Apoio (Comentários) -->
+            <div class="comments-section padded-section gradient-bg" style="margin-top: 3rem;">
+                <h2 class="section-title text-center text-white" style="margin-bottom: 2rem;">Mural de Apoio (Comentários)</h2>
+                <p class="text-center text-white" style="margin-bottom: 2rem; opacity: 0.9;">Deixe uma mensagem de apoio para a nossa ONG!</p>
+                
+                <div class="comments-wrapper glass-effect fade-scroll" style="max-width: 800px; margin: 0 auto; padding: 2.5rem; border-radius: 20px;">
+                    <form id="commentForm" style="display: flex; gap: 1rem; margin-bottom: 2.5rem; flex-wrap: wrap;">
+                        <input type="text" id="commentName" placeholder="Seu nome" required style="padding: 1rem; border-radius: 8px; border: none; flex: 1; min-width: 200px;">
+                        <input type="text" id="commentText" placeholder="Escreva sua mensagem..." required style="padding: 1rem; border-radius: 8px; border: none; flex: 2; min-width: 250px;">
+                        <button type="submit" class="btn btn-secondary" id="commentSubmitBtn" style="white-space: nowrap;">Enviar</button>
+                    </form>
+                    
+                    <div id="commentsList" style="display: flex; flex-direction: column; gap: 1rem;">
+                        <!-- Comentários Injetados via JS -->
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ABA: PROJETOS OU OFICINAS -->
+        <section id="projetos" class="tab-content">
+            <div class="header-banner banner-projetos">
+                <h1>Projetos e Oficinas</h1>
+                <p>Educação e criatividade que abrem portas.</p>
+            </div>
+            
+            <div class="padded-section">
+                <!-- Injetado via Javascript -->
+                <div id="projetos-container" class="projects-grid"></div>
+            </div>
+        </section>
+
+        <!-- ABA: CAMPANHAS -->
+        <section id="campanhas" class="tab-content">
+            <div class="header-banner banner-campanhas">
+                <h1>Campanhas Sazonais</h1>
+                <p id="dyn-campanha-subtitle">Juntos fazemos a diferença nas datas especiais.</p>
+            </div>
+            
+            <div class="padded-section campaigns-timeline" id="campanhas-container">
+               <!-- Injetado via Javascript -->
+            </div>
+        </section>
+
+        <!-- ABA: FALE CONOSCO -->
+        <section id="fale-conosco" class="tab-content">
+            <div class="header-banner banner-contato">
+                <h1>Fale Conosco</h1>
+                <p>Nossas portas estão sempre abertas para você.</p>
+            </div>
+            
+            <div class="padded-section split-container">
+                <div class="contact-form-wrapper form-card glass-effect fade-scroll">
+                    <h2>Preencha o formulário e agende a sua visita conosco!</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="input-group">
+                            <label>Nome Completo</label>
+                            <input type="text" id="contactName" placeholder="Seu nome" required>
+                        </div>
+                        <div class="input-group">
+                            <label>WhatsApp / Telefone</label>
+                            <input type="tel" id="contactPhone" placeholder="(XX) XXXXX-XXXX" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Mensagem ou Observação</label>
+                            <textarea id="contactMessage" rows="4" placeholder="Alguma dúvida ou assunto específico?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="contactSubmitBtn">Agendar Visita</button>
+                    </form>
+                </div>
+
+                <div class="contact-info-wrapper fade-scroll delay-1">
+                    <h3>Ou fale com a gente pelas Redes Sociais!</h3>
+                    <p class="subtitle">Estamos sempre online para tirar as suas dúvidas e receber seu apoio.</p>
+                    <ul class="contact-methods">
+                        <li>
+                            <a href="https://wa.me/5521999999999" target="_blank" class="contact-link">
+                                <div class="icon-circle whatsapp"><i class='bx bxl-whatsapp'></i></div>
+                                <span>(21) 99999-9999</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://instagram.com/favelaemacao" target="_blank" class="contact-link">
+                                <div class="icon-circle instagram"><i class='bx bxl-instagram'></i></div>
+                                <span>@favelaemacao</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABA: ADMIN (Nova Área) -->
+        <section id="admin" class="tab-content">
+            <div class="header-banner" style="background: #1E293B; padding: 6rem 10% 2rem;">
+                <h1><i class='bx bx-slider-alt'></i> Painel do Administrador</h1>
+                <p>Altere os textos, imagens e temas do site em tempo real.</p>
+            </div>
+
+            <div class="padded-section admin-dashboard">
+                <div class="admin-panel glass-effect">
+                    
+                    <div class="admin-tabs">
+                        <button class="admin-tab-btn active" data-tab="admin-textos">Textos da Home</button>
+                        <button class="admin-tab-btn" data-tab="admin-projetos">Meus Projetos</button>
+                        <button class="admin-tab-btn" data-tab="admin-campanhas">Campanhas</button>
+                        <button class="admin-tab-btn" data-tab="admin-sistema">Opções do Sistema</button>
+                        <button class="admin-tab-btn" style="color: #ef4444; margin-top: auto;" onclick="logoutAdmin()"><i class='bx bx-log-out'></i> Sair</button>
+                    </div>
+
+                    <div class="admin-content">
+                        <!-- Aba Textos -->
+                        <div id="admin-textos" class="admin-section active">
+                            <h2>Textos e Banner da Página Inicial</h2>
+                            <div class="input-group">
+                                <label>Título Principal</label>
+                                <input type="text" id="editHeroTitle" placeholder="Ex: Transformando Realidades...">
+                            </div>
+                            <div class="input-group">
+                                <label>Subtítulo (Resumo)</label>
+                                <textarea id="editHeroTeaser" rows="3"></textarea>
+                            </div>
+                            <div class="input-group">
+                                <label>Imagem de Fundo (URL ou caminho - ex: assets/hero.png)</label>
+                                <input type="text" id="editHeroImg">
+                            </div>
+                            <button class="btn btn-primary" onclick="saveAdminTexts()">Salvar Textos da Home</button>
+                        </div>
+
+                        <!-- Aba Projetos -->
+                        <div id="admin-projetos" class="admin-section">
+                            <h2>Gerenciar Projetos e Oficinas</h2>
+                            <p class="mb-2">Adicione ou edite os projetos exibidos no site.</p>
+                            
+                            <div id="admin-projetos-list" class="admin-items-list">
+                                <!-- Renderizado via JS -->
+                            </div>
+                            
+                            <button class="btn btn-secondary mt-2" onclick="openProjectModal()">+ Adicionar Novo Projeto</button>
+                        </div>
+
+                        <!-- Aba Campanhas -->
+                        <div id="admin-campanhas" class="admin-section">
+                            <h2>Temas e Textos das Campanhas</h2>
+                            <div class="input-group">
+                                <label>Subtítulo Aba Campanhas</label>
+                                <input type="text" id="editCampanhasSubtitle">
+                            </div>
+
+                            <div id="admin-campanhas-list" class="admin-items-list mb-2">
+                                <!-- Renderizado via JS -->
+                            </div>
+
+                            <button class="btn btn-primary" onclick="saveAdminCampaigns()">Salvar Alterações de Campanhas</button>
+                        </div>
+                        
+                        <!-- Aba Sistema -->
+                        <div id="admin-sistema" class="admin-section">
+                            <h2>Manutenção do Site</h2>
+                            <p>Caso queira restaurar as informações para a versão inicial de fábrica do site, clique abaixo:</p>
+                            <br>
+                            <button class="btn btn-secondary" onclick="resetFactoryData()" style="background: var(--color-orange); color: white;">Restaurar Site ao Padrão Zero</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Modal Editar Projeto -->
+    <div id="modal-projeto" class="modal-overlay">
+        <div class="modal-box">
+            <h3 id="modal-project-title">Editar Projeto</h3>
+            <input type="hidden" id="modal-project-index" value="-1">
+            <div class="input-group">
+                <label>Nome do Projeto / Tema</label>
+                <input type="text" id="modProjTitle">
+            </div>
+            <div class="input-group">
+                <label>Descrição</label>
+                <textarea id="modProjDesc" rows="3"></textarea>
+            </div>
+            <div class="input-group">
+                <label>Categoria principal (ex: Educação, Dança)</label>
+                <input type="text" id="modProjCat">
+            </div>
+            <div class="input-group">
+                <label>Imagem principal (URL) ou deixe em branco p/ usar cor</label>
+                <input type="text" id="modProjImg" placeholder="url.jpg ou assets/oficina.png">
+            </div>
+            <div class="modal-actions mt-2">
+                <button class="btn btn-secondary" onclick="closeModal()">Cancelar</button>
+                <button class="btn btn-primary" onclick="saveProjectModal()">Salvar Projeto</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Login (Área Restrita) -->
+    <div id="modal-login" class="modal-overlay">
+        <div class="modal-box" style="max-width: 400px; text-align: center;">
+            <h3 style="margin-bottom: 1.5rem; color: var(--color-primary);"><i class='bx bx-lock'></i> Acesso Restrito</h3>
+            <p style="margin-bottom: 2rem; color: var(--color-text-light);">Insira a senha de administrador (A senha Padrão é: <strong>admin123</strong>).</p>
+            <form id="loginForm">
+                <div class="input-group">
+                    <input type="password" id="adminPassword" placeholder="Sua senha..." required style="text-align: center; font-size: 1.2rem;">
+                </div>
+                <div class="modal-actions" style="justify-content: center; margin-top: 1rem;">
+                    <button type="button" class="btn btn-secondary" onclick="closeLoginModal()">Cancelar</button>
+                    <button type="submit" class="btn btn-primary" id="loginBtn">Entrar</button>
+                </div>
+                <p id="loginError" style="color: red; margin-top: 1rem; display: none; font-weight: bold;">Senha incorreta!</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Global Footer -->
+    <footer class="global-footer">
+        <div class="footer-bottom">
+            <p><strong>Coletivo Cultural e Social Favela em Ação</strong> &copy; 2026 <span id="admin-trigger" style="cursor: pointer; opacity: 0.2; margin-left: 10px;" title="Área Restrita do Admin"><i class='bx bx-lock-alt'></i></span></p>
+            <p>Endereço: Rua Exemplo da Paz, 123, Vila Aliança, Rio de Janeiro - RJ | Contatos: (21) 99999-9999 | contato@favelaemacao.ong.br</p>
+            <div class="footer-socials">
+                <a href="#"><i class='bx bxl-whatsapp'></i></a>
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
